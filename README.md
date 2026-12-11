@@ -48,7 +48,7 @@ The application aims to support financial inclusion and strengthen community-lev
 1. Clone the repository:
 
    ```bash
-   git clone 
+   git clone https://github.com/24156ad/SHG-Digital-Ledger
    ```
 
 2. Navigate to the project directory:
